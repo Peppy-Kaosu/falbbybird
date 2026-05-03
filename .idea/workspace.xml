@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="91adb0e5-5f7c-4354-b27c-1c8aea0b450f" name="Changes" comment="glappybrid">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-    </list>
+    <list default="true" id="91adb0e5-5f7c-4354-b27c-1c8aea0b450f" name="Changes" comment="birddy" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -78,7 +75,23 @@
       <option name="project" value="LOCAL" />
       <updated>1777611628894</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="glappybrid">
+      <option name="closed" value="true" />
+      <created>1777786725551</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1777786725551</updated>
+    </task>
+    <task id="LOCAL-00003" summary="birddy">
+      <option name="closed" value="true" />
+      <created>1777786794507</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1777786794507</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -94,6 +107,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="glappybrid" />
-    <option name="LAST_COMMIT_MESSAGE" value="glappybrid" />
+    <MESSAGE value="birddy" />
+    <option name="LAST_COMMIT_MESSAGE" value="birddy" />
   </component>
 </project>
